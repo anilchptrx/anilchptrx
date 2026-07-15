@@ -25,21 +25,21 @@ experience across Azure IaaS, observability, security, and CI/CD pipelines.
 ## 🛠️ Tech Stack
 
 **Cloud Platform**  
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat&logo=microsoft-azure&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azure-devops&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 
 **Scripting & Automation**  
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 **Monitoring & Security**  
-![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0089D6?style=flat&logo=microsoft-azure&logoColor=white)
-![Defender](https://img.shields.io/badge/Defender_for_Cloud-0078D4?style=flat&logo=microsoft&logoColor=white)
+![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Defender for Cloud](https://img.shields.io/badge/Defender%20for%20Cloud-0078D4?style=for-the-badge&logo=microsoftsecurity&logoColor=white)
 
 **ITSM & Collaboration**  
-![ServiceNow](https://img.shields.io/badge/ServiceNow-00C853?style=flat&logo=servicenow&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-00C853?style=for-the-badge&logo=servicenow&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 ---
 
